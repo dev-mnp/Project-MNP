@@ -1,0 +1,21 @@
+Supabase Project Backup
+
+Project Reference: miftepyeoqfjyjeqffet
+Backup Date: Sat Dec 26 12:50:43 IST 2026
+
+Included:
+- Database roles
+- Database schema
+- Database records
+- Edge Functions (if download succeeded)
+
+Requires separate verification or backup:
+- Storage bucket files
+- Authentication users and settings
+- Edge Function secrets
+- Custom managed-schema changes
+- Project configuration
+- API keys and external integrations
+
+Do not delete the original project until
+a successful test restoration is completed.
